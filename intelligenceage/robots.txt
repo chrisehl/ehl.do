@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://ehl.do/intelligenceage
+Sitemap: https://ehl.do/intelligenceage/sitemap.xml
