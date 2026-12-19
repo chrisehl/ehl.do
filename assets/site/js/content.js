@@ -37,7 +37,7 @@ window.STW = {
   ventures: [
     { name: "iteratec", role: "AI Transformation", url: "https://www.iteratec.com/", text: "Real enterprise AI transformation: from hyperSPRINTs to human-agent teams that ship." },
     { name: "Skalo", role: "Co-CEO", url: "https://skalo.io", text: "Backing and scaling purposeful ventures." },
-    { name: "GoGoo Fleet", role: "Co-Founder", url: "", text: "An AI-native company, run by human-agent teams from day one." }
+    { name: "GoGoo Fleet", role: "Co-Founder", url: "https://www.gogoofleet.com", text: "An AI-native company, run by human-agent teams from day one." }
   ],
 
   supported: [
