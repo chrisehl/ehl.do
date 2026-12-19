@@ -36,20 +36,20 @@ window.STW = {
 
   ventures: [
     { name: "iteratec", role: "AI Transformation", url: "https://www.iteratec.com/", text: "Real enterprise AI transformation: from hyperSPRINTs to human-agent teams that ship." },
-    { name: "Skalo", role: "Co-CEO", url: "https://www.skalo.io", text: "Backing and scaling purposeful ventures." },
+    { name: "Skalo", role: "Co-CEO", url: "https://skalo.io", text: "Backing and scaling purposeful ventures." },
     { name: "GoGoo Fleet", role: "Co-Founder", url: "", text: "An AI-native company, run by human-agent teams from day one." }
   ],
 
   supported: [
-    { name: "WAHU", url: "https://www.wahu.me" },
-    { name: "PLIM", url: "" },
-    { name: "Sphaira", url: "" },
+    { name: "WAHU", url: "https://wahu.me" },
+    { name: "PLIM", url: "https://plim.com" },
+    { name: "Sphaira", url: "https://sphaira.com" },
     { name: "Vexxel", url: "https://vexxel.bio" }
   ],
 
   // done: true = already happened (filled dot); false = upcoming (open dot)
   grandChallenges: [
-    { name: "Starnberg", when: "May 2025", topic: "The first Grand Challenge, at the Bayerischer Yacht Club.", done: true },
+    { name: "Starnberg", when: "May 2025", topic: "The AI-native organisation and human-agent teams.", done: true },
     { name: "London", when: "Sep 2025", topic: "AI-powered digital innovation and transformation.", done: true },
     { name: "Mallorca", when: "Mar 2026", topic: "Agentic intelligence and ecosystem power.", done: true },
     { name: "Vienna", when: "May 2026", topic: "An AI-native operating system for organisations.", done: true },
