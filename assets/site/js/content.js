@@ -44,7 +44,8 @@ window.STW = {
     { name: "WAHU", url: "https://wahu.me" },
     { name: "PLIM", url: "https://plim.com" },
     { name: "Sphaira", url: "https://sphaira.com" },
-    { name: "Vexxel", url: "https://vexxel.bio" }
+    { name: "Vexxel", url: "https://vexxel.bio" },
+    { name: "The DO", url: "https://thedo.world" }
   ],
 
   // done: true = already happened (filled dot); false = upcoming (open dot)
