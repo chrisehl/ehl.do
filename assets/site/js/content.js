@@ -55,8 +55,8 @@ window.STW = {
     { name: "Mallorca", when: "Mar 2026", topic: "Agentic intelligence and ecosystem power.", done: true },
     { name: "Vienna", when: "May 2026", topic: "An AI-native operating system for organisations.", done: true },
     { name: "China", when: "Oct 2026", topic: "Embodied intelligence: AI + robotics in Beijing, Shanghai and Shenzhen. White paper coming soon.", done: true },
-    { name: "US Space", when: "Apr 2027", topic: "San Francisco and Texas. Frontier space technology.", done: false },
-    { name: "Robotics", when: "Jun 2027", topic: "Munich, Germany. Leading use cases in robotics.", done: false }
+    { name: "San Francisco + Texas", when: "Apr 2027", topic: "Frontier space technology.", done: false },
+    { name: "Munich", when: "Jun 2027", topic: "Leading use cases in robotics.", done: false }
   ],
 
   // Lead books: img "" shows a typographic Spin The Wheel cover
